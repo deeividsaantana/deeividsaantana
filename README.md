@@ -1,6 +1,6 @@
 [![Deivid Santana — Desenvolvimento de Sistemas](./assets/banner.svg)](https://santanadevportifolio.vercel.app)
 
-## >_ Olá, que bom te ver por aqui!
+https://raw.githubusercontent.com/nixin72/nixin72/master/wave.gif## >_ Olá, que bom te ver por aqui!
 
 Eu sou o **Deivid Santana**, Desenvolvedor de Sistemas em **Suzano, SP**, focado em **aplicações web full-stack, automação de processos e engenharia de dados**.
 
