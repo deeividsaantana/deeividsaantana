@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" fill="none">
+  <defs>
+    <pattern id="h3" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1.2"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="430" fill="#0a0a0a"/>
+  <rect x="0.5" y="0.5" width="1199" height="429" stroke="#ffffff" stroke-opacity="0.08"/>
+
+  <!-- Trajetória Header -->
+  <text x="28" y="40" fill="#f0ece8" font-family="Georgia, 'Playfair Display', serif" font-size="28">Trajetória</text>
+  <line x1="0" y1="56" x2="1200" y2="56" stroke="#ffffff" stroke-opacity="0.08"/>
+
+  <!-- Split Columns -->
+  <line x1="600" y1="56" x2="600" y2="312" stroke="#ffffff" stroke-opacity="0.08"/>
+  <text x="28" y="80" fill="#5e5c5a" font-family="ui-monospace,monospace" font-size="11" letter-spacing="2">EXPERIÊNCIA</text>
+  <text x="628" y="80" fill="#5e5c5a" font-family="ui-monospace,monospace" font-size="11" letter-spacing="2">FORMAÇÃO</text>
+  <line x1="0" y1="92" x2="1200" y2="92" stroke="#ffffff" stroke-opacity="0.08"/>
+
+  <!-- Left: Experiência -->
+  <circle cx="40" cy="122" r="11" fill="#121214" stroke="#ffffff" stroke-opacity="0.18"/>
+  <text x="40" y="125.5" text-anchor="middle" fill="#f0ece8" font-family="ui-monospace,monospace" font-size="9" font-weight="700">RN</text>
+  <text x="62" y="122" fill="#f0ece8" font-family="system-ui,sans-serif" font-size="14.5" font-weight="600">Renea Infraestrutura</text>
+  <text x="62" y="138" fill="#bcb8b4" font-family="system-ui,sans-serif" font-size="13">Auxiliar Técnico &amp; Dev do Cintravyse · 06.2026 - atual</text>
+
+  <circle cx="40" cy="188" r="11" fill="#121214" stroke="#ffffff" stroke-opacity="0.18"/>
+  <text x="40" y="191.5" text-anchor="middle" fill="#f0ece8" font-family="ui-monospace,monospace" font-size="9" font-weight="700">LI</text>
+  <text x="62" y="188" fill="#f0ece8" font-family="system-ui,sans-serif" font-size="14.5" font-weight="600">Rede Lojas Imagem</text>
+  <text x="62" y="204" fill="#bcb8b4" font-family="system-ui,sans-serif" font-size="13">Auxiliar Técnico de Informática · 12.2025 - 05.2026</text>
+
+  <circle cx="40" cy="254" r="11" fill="#121214" stroke="#ffffff" stroke-opacity="0.18"/>
+  <text x="40" y="257.5" text-anchor="middle" fill="#f0ece8" font-family="ui-monospace,monospace" font-size="9" font-weight="700">IN</text>
+  <text x="62" y="254" fill="#f0ece8" font-family="system-ui,sans-serif" font-size="14.5" font-weight="600">Innovapack Embalagens</text>
+  <text x="62" y="270" fill="#bcb8b4" font-family="system-ui,sans-serif" font-size="13">Aprendiz de TI (Infra &amp; Suporte) · 06.2024 - 10.2025</text>
+
+  <!-- Right: Formação -->
+  <circle cx="640" cy="122" r="11" fill="#004B8D" stroke="#00A0DF" stroke-width="1.4"/>
+  <text x="640" y="125" text-anchor="middle" fill="#ffffff" font-family="system-ui,sans-serif" font-size="7.5" font-weight="800">UMC</text>
+  <text x="662" y="122" fill="#f0ece8" font-family="system-ui,sans-serif" font-size="14.5" font-weight="600">UMC — Universidade de Mogi das Cruzes</text>
+  <text x="662" y="138" fill="#bcb8b4" font-family="system-ui,sans-serif" font-size="13">Análise e Desenvolvimento de Sistemas · 02.2026 - 06.2028</text>
+
+  <rect x="625" y="177" width="30" height="20" rx="4" fill="#141416" stroke="#ED145B" stroke-opacity="0.45"/>
+  <text x="640" y="190.5" text-anchor="middle" fill="#ED145B" font-family="system-ui,sans-serif" font-size="8.5" font-weight="800">FIAP</text>
+  <text x="662" y="188" fill="#f0ece8" font-family="system-ui,sans-serif" font-size="14.5" font-weight="600">FIAP</text>
+  <text x="662" y="204" fill="#bcb8b4" font-family="system-ui,sans-serif" font-size="13">Cyber Security · Cloud (AWS &amp; SQL Azure) · Infraestrutura · 2025</text>
+
+  <circle cx="640" cy="254" r="11" fill="#ffffff"/>
+  <text x="640" y="258" text-anchor="middle" fill="#4285F4" font-family="system-ui,sans-serif" font-size="11" font-weight="800">G</text>
+  <text x="662" y="254" fill="#f0ece8" font-family="system-ui,sans-serif" font-size="14.5" font-weight="600">Google · Coursera</text>
+  <text x="662" y="270" fill="#bcb8b4" font-family="system-ui,sans-serif" font-size="13">IT Support Professional Certificate · 2025 · Ativa</text>
+
+  <!-- Stripe Band -->
+  <line x1="0" y1="312" x2="1200" y2="312" stroke="#ffffff" stroke-opacity="0.08"/>
+  <rect x="1" y="313" width="1198" height="28" fill="url(#h3)"/>
+  <line x1="0" y1="341" x2="1200" y2="341" stroke="#ffffff" stroke-opacity="0.08"/>
+
+  <!-- Contact Footer Row -->
+  <text x="28" y="380" fill="#f0ece8" font-family="Georgia, 'Playfair Display', serif" font-size="24">deivid.santana7002@gmail.com</text>
+  <text x="28" y="404" fill="#5e5c5a" font-family="system-ui,sans-serif" font-size="12.5">Aberto a conversas sobre oportunidades em desenvolvimento, automação e dados</text>
+  <text x="910" y="388" fill="#bcb8b4" font-family="ui-monospace,monospace" font-size="12" letter-spacing="1.4">santanadevportifolio.vercel.app ↗</text>
+</svg>
