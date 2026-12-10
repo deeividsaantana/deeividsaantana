@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="196" viewBox="0 0 420 196" fill="none">
+  <rect x="0.5" y="0.5" width="419" height="195" rx="6" stroke="#1f2328" stroke-opacity="0.15"/>
+  <text x="20" y="32" fill="#656d76" font-family="ui-monospace,monospace" font-size="10" letter-spacing="1">dogu-financas.vercel.app · POSTGRESQL 17</text>
+  <text x="20" y="60" fill="#047857" font-family="system-ui,sans-serif" font-size="19" font-weight="600">23 / 23 RLS</text>
+  <text x="148" y="60" fill="#3b434b" font-family="ui-monospace,monospace" font-size="11.5">BIGINT · Dogu IA · RPCs</text>
+  <line x1="20" y1="76" x2="400" y2="76" stroke="#1f2328" stroke-opacity="0.1"/>
+  <text x="20" y="108" fill="#1f2328" font-family="Georgia, 'Playfair Display', serif" font-size="22">Dogu Finanças</text>
+  <rect x="334" y="90" width="66" height="22" rx="11" stroke="#1f2328" stroke-opacity="0.22"/>
+  <text x="367" y="104" text-anchor="middle" fill="#3b434b" font-family="ui-monospace,monospace" font-size="9" letter-spacing="1">NO AR</text>
+  <text x="20" y="132" fill="#3b434b" font-family="system-ui,sans-serif" font-size="12">Controladoria financeira em centavos inteiros (BIGINT),</text>
+  <text x="20" y="148" fill="#3b434b" font-family="system-ui,sans-serif" font-size="12">Dogu IA em linguagem natural e isolamento zero-trust.</text>
+  <text x="20" y="178" fill="#656d76" font-family="ui-monospace,monospace" font-size="10">TypeScript · React · PostgreSQL · Supabase · Vitest</text>
+</svg>
